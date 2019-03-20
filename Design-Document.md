@@ -10,7 +10,7 @@ Iterative Change
 * My idea for the AP CompSci Create Performance Task will be a simple game. 
 * My concept will take the basic concepts of automated crafting and process engineering from Factorio and similar games. 
 * I’ll need to create a basic 2D game engine in an HTML5 Canvas. 
-~~* I will call it “Sound Factory,” as I’d like to introduce a unique element to my game; The player will output notes based on resources gathered from the environment.~~ EDIT: Maybe just stick to a basic automation game about mining minerals and such. Game engine first, the unique concept later.
+* ~~I will call it “Sound Factory,” as I’d like to introduce a unique element to my game; The player will output notes based on resources gathered from the environment.~~ EDIT: Maybe just stick to a basic automation game about mining minerals and such. Game engine first, the unique concept later.
 
 * As there isn’t enough time to develop a GUI system within the canvas itself, GUI data will be handed up to the HTML5 and CSS elements of the page.
 * The canvas will need to occupy all available screen space and adjust based on which elements of the HTML5-based menus are visible.
